@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Kuis Pengetahuan Umum</title>
+    <link rel="stylesheet" href="kuis-style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Kuis Pengetahuan Umum</h1>
+            <div class="quiz-info">
+                <span id="questionCounter">Pertanyaan: 1/10</span>
+                <span id="score">Skor: 0</span>
+            </div>
+        </header>
+
+        <main>
+            <div id="start-screen" class="screen active">
+                <h2>Selamat Datang di Kuis!</h2>
+                <p>Uji pengetahuan umum Anda dengan 10 pertanyaan menarik.</p>
+                <button id="start-btn" class="btn-primary">Mulai Kuis</button>
+            </div>
+
+            <div id="quiz-screen" class="screen">
+                <div class="question-section">
+                    <h2 id="question-text">Pertanyaan akan muncul di sini</h2>
+                </div>
+                
+                <div class="options-section">
+                    <div class="options-grid">
+                        <button class="option-btn" data-index="0">Pilihan A</button>
+                        <button class="option-btn" data-index="1">Pilihan B</button>
+                        <button class="option-btn" data-index="2">Pilihan C</button>
+                        <button class="option-btn" data-index="3">Pilihan D</button>
+                    </div>
+                </div>
+
+                <div class="navigation-section">
+                    <button id="prev-btn" class="btn-secondary">Sebelumnya</button>
+                    <button id="next-btn" class="btn-primary">Berikutnya</button>
+                    <button id="submit-btn" class="btn-success">Selesai</button>
+                </div>
+            </div>
+
+            <div id="result-screen" class="screen">
+                <h2>Hasil Kuis</h2>
+                <div class="result-content">
+                    <div id="score-display" class="score-display">
+                        Skor Akhir: <span id="final-score">0</span>/10
+                    </div>
+                    <div id="score-message" class="score-message">
+                        Pesan hasil akan muncul di sini
+                    </div>
+                    <div class="result-actions">
+                        <button id="restart-btn" class="btn-primary">Main Lagi</button>
+                        <button id="review-btn" class="btn-secondary">Lihat Review</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="review-screen" class="screen">
+                <h2>Review Jawaban</h2>
+                <div id="review-questions" class="review-questions">    
+                </div>
+                <div class="review-actions">
+                    <button id="back-to-result" class="btn-secondary">Kembali ke Hasil</button>
+                    <button id="new-quiz" class="btn-primary">Kuis Baru</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="kuis-script.js"></script>
+</body>
+</html>
